@@ -6,7 +6,7 @@ This place only holds the app file, so that every phone with Spur finds the newe
 
 ## Put it on your phone
 
-1. Open the [newest version](https://github.com/benibenj/spur-app/releases/latest) on your phone and tap the file that ends with `.apk`.
+1. On your phone, tap [**spur.apk**](https://github.com/benibenj/spur-app/releases/latest/download/spur.apk). It is always the newest version.
 2. Open the download. The first time, Android asks whether your browser may install apps. Allow it and go back.
 3. Tap Install, or Update when you have an older Spur. Your days stay where they are.
 
