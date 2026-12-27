@@ -1,0 +1,32 @@
+# Spur
+
+A small Android app that records a day of skiing in Arosa Lenzerheide. *Spur* is German for the trace a ski leaves in fresh snow.
+
+This place only holds the app file, so that every phone with Spur finds the newest version. The code is not public.
+
+## Put it on your phone
+
+1. Open the [newest version](https://github.com/benibenj/spur-app/releases/latest) on your phone and tap the file that ends with `.apk`.
+2. Open the download. The first time, Android asks whether your browser may install apps. Allow it and go back.
+3. Tap Install, or Update when you have an older Spur. Your days stay where they are.
+
+It needs Android 8 or newer. On a Samsung, Auto Blocker may stop it: switch it off under Settings, Security and privacy. You can switch it on again afterwards.
+
+From then on Spur finds new versions by itself and offers to install them.
+
+## Your data
+
+Spur uses GPS only between Start and Finish. Your days stay on your phone, and in its Google backup if you have one. From the internet it only fetches which lifts and pistes are open, what the weather was, and new versions of itself, and it asks for the same on every phone.
+
+## Good to know
+
+Spur is a private hobby project and no app of the resort. Whether a lift runs or a piste is open is up to the resort: the signs on the mountain are right, the app may be wrong.
+
+## Thanks to
+
+- [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors for pistes, lifts, restaurants and buildings (ODbL)
+- [swisstopo](https://www.swisstopo.admin.ch) for the heights (swissALTI3D, DHM25)
+- [Arosa Lenzerheide](https://arosalenzerheide.swiss) and [LiftRadar](https://liftradar.eu) (CC BY 4.0) for open lifts and pistes
+- [MeteoSwiss](https://www.meteoswiss.admin.ch), [SLF](https://www.slf.ch) and [Open-Meteo](https://open-meteo.com) (CC BY 4.0) for the weather
+- [Barlow](https://github.com/jpt/barlow), the typeface (SIL Open Font License)
+- AndroidX, Jetpack Compose and Kotlin (Apache License 2.0)
